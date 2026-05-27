@@ -1,0 +1,47 @@
+:root{
+  --primary:#1e88e5;
+  --primary2:#4fc3f7;
+  --text:#333;
+}
+
+*{font-family:'Segoe UI',sans-serif;}
+
+body{
+  background:linear-gradient(135deg,#eef7fb,#ffffff);
+  color:var(--text);
+}
+
+.navbar-custom{
+  background:linear-gradient(90deg,var(--primary),var(--primary2));
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+.navbar-custom .navbar-brand{
+  color:#fff !important;
+  font-weight:800;
+}
+
+.btn-modern{
+  background:linear-gradient(90deg,#29b6f6,var(--primary2));
+  border:none;
+  color:#fff !important;
+  border-radius:12px;
+  padding:10px 22px;
+  font-weight:700;
+  transition:0.3s;
+  text-decoration:none;
+  display:inline-block;
+}
+.btn-modern:hover{transform:scale(1.05);}
+
+.custom-card{
+  background:#fff;
+  border-radius:20px;
+  padding:25px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.page-title{
+  color:#1976d2;
+  font-weight:900;
+}
+
